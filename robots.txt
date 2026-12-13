@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ffroliva.github.io/gflow-cli/sitemap.xml
+Sitemap: https://ffroliva.github.io/gflow-cli/docs/sitemap.xml
