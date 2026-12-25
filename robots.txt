@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://ffroliva.github.io/gflow-cli/sitemap.xml
 Sitemap: https://ffroliva.github.io/gflow-cli/docs/sitemap.xml
+Sitemap: https://ffroliva.github.io/musectl/sitemap.xml
